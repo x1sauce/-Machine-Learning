@@ -1,0 +1,48 @@
+[Executed at: Mon Oct 20 17:24:21 PDT 2025]
+
+test_f1_score function gets: 3/3
+--
+test_euclidean_distance function gets: 4/4
+--
+test_cosine_sim_distance function gets: 4/4
+--
+test_minkowski_distance function gets: 4/4
+--
+test_normalization_scaler function gets: 5/5
+--
+test_minmax_scaler function gets: 5/5
+--
+test_tuning_without_scaling_1 function gets: 2/2
+--
+test_model_prediction_1 function gets: 1/1
+--
+test_tuning_with_scaling_1 function gets: 2/2
+--
+test_tuning_without_scaling_2 function gets: 2/2
+--
+test_model_prediction_2 function gets: 1/1
+--
+test_tuning_with_scaling_2 function gets: 2/2
+--
+test_tuning_without_scaling_3 function gets: 2/2
+--
+test_model_prediction_3 function gets: 1/1
+--
+test_tuning_with_scaling_3 function gets: 2/2
+--
+test_tuning_without_scaling_4 function gets: 2/2
+--
+test_model_prediction_4 function gets: 1/1
+--
+test_tuning_with_scaling_4 function gets: 2/2
+--
+test_tuning_without_scaling_5 function gets: 2/2
+--
+test_model_prediction_5 function gets: 1/1
+--
+test_tuning_with_scaling_5 function gets: 2/2
+--
+...###...
+Total score: 50/50
+--
+processing time 8.711128950119019
